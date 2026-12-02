@@ -6,6 +6,7 @@ An open-source collection of reusable AI agents, skills, tools, and multi-agent 
 
 | Agent | Runtime | Purpose | Status |
 | --- | --- | --- | --- |
+| [Deep Research Studio](docs/deep-research.md) | Claude Code | Five specialized agents, research orchestration, claim ledger and independent audit | Advanced preview; live testing pending |
 | [Research Analyst](.claude/agents/research-analyst.md) | Claude Code | Evidence-based research, comparisons, and reports | Initial release; runtime testing pending |
 
 ## Quick start
@@ -43,6 +44,18 @@ Copy-Item -Path ".claude\agents\research-analyst.md" -Destination "$HOME\.claude
 ```
 
 Review the agent before installing. Restart Claude Code if necessary. To install into a single existing project instead, copy the file to that project's `.claude/agents/` directory.
+
+## Deep Research Studio (advanced)
+
+Launch Claude Code from the cloned repository and enter:
+
+```text
+/deep-research mode=standard Compare Google ADK and Claude Agent SDK for a production multi-agent application.
+```
+
+The skill coordinates five workers for planning, independent research, synthesis and evidence audit. Choose quick, standard or deep mode. A structured ledger and optional Node.js validator are included. No extra dependencies for the agent workflow; Node.js 18+ for the validator.
+
+[Architecture and installation](docs/deep-research.md) · [Examples and evaluation](examples/deep-research.md)
 
 ## Research Analyst
 
