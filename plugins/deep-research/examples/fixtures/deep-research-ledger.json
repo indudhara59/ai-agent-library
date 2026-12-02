@@ -1,0 +1,52 @@
+{
+  "question": "Synthetic fixture — not factual research",
+  "mode": "standard",
+  "as_of": "2026-01-03",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Synthetic specification",
+      "publisher": "Example A",
+      "independence_group": "A",
+      "location": "https://example.com/spec",
+      "kind": "primary",
+      "inspected": true,
+      "published": null,
+      "accessed": "2026-01-03"
+    },
+    {
+      "id": "S2",
+      "title": "Synthetic independent review",
+      "publisher": "Example B",
+      "independence_group": "B",
+      "location": "https://example.org/review",
+      "kind": "secondary",
+      "inspected": true,
+      "published": "2026-01-01",
+      "accessed": "2026-01-03"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "question_id": "Q1",
+      "text": "A fabricated statement for validator testing only",
+      "status": "verified",
+      "confidence": "high",
+      "evidence": [
+        {
+          "source_id": "S1",
+          "stance": "supports",
+          "locator": "section 1",
+          "note": "synthetic support"
+        },
+        {
+          "source_id": "S2",
+          "stance": "supports",
+          "locator": "section 2",
+          "note": "synthetic corroboration"
+        }
+      ]
+    }
+  ]
+}

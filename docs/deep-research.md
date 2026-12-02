@@ -33,7 +33,18 @@ The coordinator is a manually invoked skill and workers are project subagents, n
 - Deterministic validation and regression fixtures without extra dependencies.
 - Transparent execution log and no fabricated tool or validation claims.
 
-## Installation
+## Plugin installation
+
+Install from any terminal:
+
+```bash
+claude plugin marketplace add indudhara59/ai-agent-library
+claude plugin install deep-research@ai-agent-library --scope user
+```
+
+Start Claude Code in your own project and use `/deep-research:deep-research mode=deep <question>`. Plugin workers use the `deep-research:` namespace. The bundled validator is referenced by its installed plugin path rather than by the user's current project directory. [Plugin guide](../plugins/deep-research/README.md).
+
+## Manual installation (alternative)
 
 Clone the entire repository and run Claude Code from its root; invoke `/deep-research`. For another project, copy all five new worker Markdown files into its `.claude/agents/` and the complete `deep-research` folder into its `.claude/skills/`. Copy `tools/validate-ledger.mjs` if local validation is desired. Review files and avoid overwriting existing names. For personal installation use the corresponding directories under `~/.claude/`; the validator can be run from wherever you saved it. Restart Claude Code if components are not discovered.
 

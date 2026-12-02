@@ -9,7 +9,39 @@ An open-source collection of reusable AI agents, skills, tools, and multi-agent 
 | [Deep Research Studio](docs/deep-research.md) | Claude Code | Five specialized agents, research orchestration, claim ledger and independent audit | Advanced preview; live testing pending |
 | [Research Analyst](.claude/agents/research-analyst.md) | Claude Code | Evidence-based research, comparisons, and reports | Initial release; runtime testing pending |
 
-## Quick start
+## Recommended installation — Claude Code plugin
+
+Run these commands in your terminal (not inside a Claude Code chat):
+
+```bash
+claude plugin marketplace add indudhara59/ai-agent-library
+claude plugin install deep-research@ai-agent-library --scope user
+```
+
+Then open any existing project with `claude` and invoke:
+
+```text
+/deep-research:deep-research mode=standard Compare Google ADK and Claude Agent SDK for a production multi-agent application.
+```
+
+For a single lightweight worker, mention `@agent-deep-research:research-analyst`. Inside an interactive session you can alternatively use `/plugin marketplace add indudhara59/ai-agent-library`, then `/plugin install deep-research@ai-agent-library` and confirm installation in the panel. Start a new session or use `/reload-plugins` if needed.
+
+Install with `--scope project` instead of `--scope user` to share the plugin configuration with a project. No additional hosting or publisher API key is required; users supply their own authorized Claude access.
+
+[Plugin documentation](plugins/deep-research/README.md) · [Marketplace catalog](.claude-plugin/marketplace.json)
+
+### Update or uninstall
+
+```bash
+claude plugin marketplace update ai-agent-library
+claude plugin update deep-research@ai-agent-library --scope user
+```
+
+To uninstall instead, run `claude plugin uninstall deep-research@ai-agent-library --scope user`. Use the same scope as installation. Reload or restart Claude Code after changes.
+
+The plugin is version 0.1.0 (preview); live installation and agent execution have not yet been tested in Claude Code.
+
+## Alternative: manual installation / source checkout
 
 You need a working [Claude Code installation](https://code.claude.com/docs/en/quickstart) and authorized model access. The agent definition is free to download; model usage may incur costs or count toward your plan's limits.
 
@@ -45,9 +77,9 @@ Copy-Item -Path ".claude\agents\research-analyst.md" -Destination "$HOME\.claude
 
 Review the agent before installing. Restart Claude Code if necessary. To install into a single existing project instead, copy the file to that project's `.claude/agents/` directory.
 
-## Deep Research Studio (advanced)
+## Deep Research Studio (manual checkout)
 
-Launch Claude Code from the cloned repository and enter:
+For the unbundled project-level skill in a cloned repository, launch Claude Code and enter:
 
 ```text
 /deep-research mode=standard Compare Google ADK and Claude Agent SDK for a production multi-agent application.

@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { validateLedger } from '../tools/validate-ledger.mjs';
+const fixture = JSON.parse(readFileSync(new URL('../examples/fixtures/deep-research-ledger.json', import.meta.url), 'utf8'));
+test("valid independent corroboration", () => { const d = structuredClone(fixture); (d=>{})(d); assert.equal(validateLedger(d).length === 0, true); });
+test("duplicate source ID", () => { const d = structuredClone(fixture); (d=>{d.sources[1].id="S1"})(d); assert.equal(validateLedger(d).length === 0, false); });
+test("same underlying source group", () => { const d = structuredClone(fixture); (d=>{d.sources[1].independence_group=" a "})(d); assert.equal(validateLedger(d).length === 0, false); });
+test("uninspected corroboration", () => { const d = structuredClone(fixture); (d=>{d.sources[1].inspected=false})(d); assert.equal(validateLedger(d).length === 0, false); });
+test("no primary support", () => { const d = structuredClone(fixture); (d=>{d.sources[0].kind="secondary"})(d); assert.equal(validateLedger(d).length === 0, false); });
+test("unresolved contradiction", () => { const d = structuredClone(fixture); (d=>{d.claims[0].evidence[1].stance="contradicts"})(d); assert.equal(validateLedger(d).length === 0, false); });
+test("unknown source", () => { const d = structuredClone(fixture); (d=>{d.claims[0].evidence[0].source_id="S99"})(d); assert.equal(validateLedger(d).length === 0, false); });
+test("invalid calendar date", () => { const d = structuredClone(fixture); (d=>{d.as_of="2026-02-30"})(d); assert.equal(validateLedger(d).length === 0, false); });
+test("duplicate claim ID", () => { const d = structuredClone(fixture); (d=>{d.claims.push(d.claims[0])})(d); assert.equal(validateLedger(d).length === 0, false); });
+test("unsupported low confidence claim", () => { const d = structuredClone(fixture); (d=>{d.claims[0].status="unsupported";d.claims[0].confidence="low";d.claims[0].evidence=[]})(d); assert.equal(validateLedger(d).length === 0, true); });
+test("future access date", () => { const d = structuredClone(fixture); (d=>{d.sources[0].accessed="2027-01-01"})(d); assert.equal(validateLedger(d).length === 0, false); });
+test('reject non-object ledger', () => assert.notEqual(validateLedger(null).length, 0));

@@ -1,0 +1,17 @@
+{
+  "name": "deep-research",
+  "version": "0.1.0",
+  "description": "Evidence-audited multi-agent research with planning, independent investigation, synthesis, critical review and optional deterministic validation.",
+  "author": {
+    "name": "indudhara59"
+  },
+  "homepage": "https://github.com/indudhara59/ai-agent-library",
+  "repository": "https://github.com/indudhara59/ai-agent-library",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "multi-agent",
+    "evidence",
+    "analysis"
+  ]
+}

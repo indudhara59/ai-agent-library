@@ -1,0 +1,14 @@
+{
+  "name": "ai-agent-library",
+  "description": "Reusable AI agent systems for professional work",
+  "owner": {
+    "name": "indudhara59"
+  },
+  "plugins": [
+    {
+      "name": "deep-research",
+      "source": "./plugins/deep-research",
+      "description": "Evidence-audited multi-agent research with planning, independent investigation, synthesis, critical review and optional deterministic validation."
+    }
+  ]
+}
