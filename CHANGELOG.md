@@ -1,5 +1,11 @@
 # Changelog
 
+## Software Engineering Studio 0.1.0 — marketplace preview
+
+- Add an independent engineering plugin with ten workers and four workflows for feature delivery, debugging, review and release readiness.
+- Include UI/UX handoff traceability, scoped edits, test evidence, independent code/security reviews, recovery planning and a delivery-record validator with regression tests.
+- Preserve the existing Deep Research and UI/UX Design plugins. Live runtime testing pending.
+
 ## UI/UX Design Studio 0.1.0 — marketplace preview
 
 - Register an independent UI/UX Design Studio plugin with seven specialized workers and three coordinated skills.

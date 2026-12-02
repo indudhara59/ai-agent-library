@@ -14,6 +14,11 @@
       "name": "ui-ux-design",
       "source": "./plugins/ui-ux-design",
       "description": "Multi-agent product design, UX audits and design systems with accessibility review, responsive specifications and structured engineering handoff."
+    },
+    {
+      "name": "software-engineering",
+      "source": "./plugins/software-engineering",
+      "description": "Multi-agent software delivery: architecture, frontend, backend, database changes, testing, security review, debugging and release readiness with an executable delivery gate."
     }
   ]
 }

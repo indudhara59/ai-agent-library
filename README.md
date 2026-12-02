@@ -8,6 +8,7 @@ An open-source collection of reusable AI agents, skills, tools, and multi-agent 
 | --- | --- | --- | --- |
 | [Deep Research Studio](docs/deep-research.md) | Claude Code | Five specialized agents, research orchestration, claim ledger and independent audit | Advanced preview; live testing pending |
 | [UI/UX Design Studio](plugins/ui-ux-design/README.md) | Claude Code | Seven design agents, three workflows, accessibility and structured handoff | Advanced preview; live testing pending |
+| [Software Engineering Studio](plugins/software-engineering/README.md) | Claude Code | Ten engineering agents, four workflows, implementation and quality gates | Advanced preview; live testing pending |
 | [Research Analyst](.claude/agents/research-analyst.md) | Claude Code | Evidence-based research, comparisons, and reports | Initial release; runtime testing pending |
 
 ## Recommended installation — Claude Code plugin
@@ -47,6 +48,23 @@ Open your project and use:
 ```
 
 Other workflows: `/ui-ux-design:ux-audit` and `/ui-ux-design:design-system`. [Plugin guide](plugins/ui-ux-design/README.md). Preview: live runtime tests pending.
+
+### Software Engineering Studio
+
+After registering or updating the marketplace:
+
+```bash
+claude plugin marketplace update ai-agent-library
+claude plugin install software-engineering@ai-agent-library --scope user
+```
+
+In your own project:
+
+```text
+/software-engineering:build-feature mode=deep Implement the approved design handoff at docs/design-contract.json.
+```
+
+Other workflows: `/software-engineering:fix-bug`, `/software-engineering:review-code`, and `/software-engineering:release-check`. [Plugin guide](plugins/software-engineering/README.md). Preview: live runtime tests pending.
 
 ### Update or uninstall
 

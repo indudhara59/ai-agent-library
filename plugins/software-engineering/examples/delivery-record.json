@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "title": "Synthetic task-list feature (not actual execution)",
+  "status": "ready",
+  "scope": {
+    "allowed_paths": [
+      "src/tasks/",
+      "tests/tasks.test.mjs"
+    ],
+    "changed_paths": [
+      "src/tasks/list.mjs",
+      "tests/tasks.test.mjs"
+    ]
+  },
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "List tasks",
+      "acceptance_ids": [
+        "A1"
+      ],
+      "origin": "synthetic example"
+    }
+  ],
+  "acceptance": [
+    {
+      "id": "A1",
+      "requirement_id": "R1",
+      "text": "Empty list is rendered correctly",
+      "check_ids": [
+        "K1"
+      ],
+      "status": "pass"
+    }
+  ],
+  "checks": [
+    {
+      "id": "K1",
+      "kind": "test",
+      "required": true,
+      "command": "node --test tests/tasks.test.mjs",
+      "status": "pass",
+      "exit_code": 0,
+      "evidence": "Synthetic pass record for validator fixture only"
+    }
+  ],
+  "reviews": [
+    {
+      "role": "code",
+      "status": "pass",
+      "evidence": "Synthetic review fixture"
+    },
+    {
+      "role": "security",
+      "status": "pass",
+      "evidence": "Synthetic review fixture"
+    }
+  ],
+  "issues": [],
+  "recovery": "Synthetic example: revert feature changes only after user approval.",
+  "limitations": [
+    "Fixture is synthetic; no application or test was executed."
+  ]
+}

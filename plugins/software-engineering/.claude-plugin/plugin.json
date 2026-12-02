@@ -1,0 +1,19 @@
+{
+  "name": "software-engineering",
+  "version": "0.1.0",
+  "description": "Multi-agent software delivery: architecture, frontend, backend, database changes, testing, security review, debugging and release readiness with an executable delivery gate.",
+  "author": {
+    "name": "indudhara59"
+  },
+  "homepage": "https://github.com/indudhara59/ai-agent-library",
+  "repository": "https://github.com/indudhara59/ai-agent-library",
+  "license": "MIT",
+  "keywords": [
+    "software-engineering",
+    "coding",
+    "testing",
+    "security",
+    "architecture",
+    "devops"
+  ]
+}
