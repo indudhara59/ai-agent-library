@@ -9,6 +9,11 @@
       "name": "deep-research",
       "source": "./plugins/deep-research",
       "description": "Evidence-audited multi-agent research with planning, independent investigation, synthesis, critical review and optional deterministic validation."
+    },
+    {
+      "name": "ui-ux-design",
+      "source": "./plugins/ui-ux-design",
+      "description": "Multi-agent product design, UX audits and design systems with accessibility review, responsive specifications and structured engineering handoff."
     }
   ]
 }

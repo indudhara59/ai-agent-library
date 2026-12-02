@@ -1,5 +1,12 @@
 # Changelog
 
+## UI/UX Design Studio 0.1.0 — marketplace preview
+
+- Register an independent UI/UX Design Studio plugin with seven specialized workers and three coordinated skills.
+- Include WCAG-oriented design review guidance, structured screen/component contracts, handoff template, synthetic example and optional contrast/consistency validator.
+- Add regression tests and installation instructions. Preserve Deep Research Studio unchanged.
+- Live Claude Code installation and execution pending.
+
 ## Deep Research Studio 0.1.0 — marketplace preview
 
 - Publish the GitHub-hosted Claude Code marketplace catalog.

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "title": "Illustrative task dashboard (synthetic)",
+  "requirements": [
+    {
+      "id": "R1",
+      "text": "Users can view task status",
+      "basis": "assumption"
+    }
+  ],
+  "tokens": [
+    {
+      "id": "color.text",
+      "value": "#172033"
+    },
+    {
+      "id": "color.surface",
+      "value": "#ffffff"
+    },
+    {
+      "id": "space.md",
+      "value": "16px"
+    }
+  ],
+  "components": [
+    {
+      "id": "C1",
+      "name": "Task card",
+      "interactive": true,
+      "states": [
+        "default",
+        "focus",
+        "disabled"
+      ],
+      "token_ids": [
+        "color.text",
+        "color.surface",
+        "space.md"
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "id": "S1",
+      "name": "Dashboard",
+      "kind": "data",
+      "requirement_ids": [
+        "R1"
+      ],
+      "component_ids": [
+        "C1"
+      ],
+      "states": [
+        "default",
+        "loading",
+        "empty",
+        "error"
+      ],
+      "layouts": {
+        "narrow": "Single column cards",
+        "wide": "Responsive two column cards"
+      }
+    }
+  ],
+  "contrast_checks": [
+    {
+      "id": "K1",
+      "foreground_token": "color.text",
+      "background_token": "color.surface",
+      "kind": "normal-text"
+    }
+  ],
+  "acceptance_tests": [
+    {
+      "id": "T1",
+      "requirement_id": "R1",
+      "screen_id": "S1",
+      "text": "Task status is visible and announced with meaningful text."
+    }
+  ],
+  "issues": [],
+  "review_status": "incomplete"
+}

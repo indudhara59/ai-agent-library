@@ -7,6 +7,7 @@ An open-source collection of reusable AI agents, skills, tools, and multi-agent 
 | Agent | Runtime | Purpose | Status |
 | --- | --- | --- | --- |
 | [Deep Research Studio](docs/deep-research.md) | Claude Code | Five specialized agents, research orchestration, claim ledger and independent audit | Advanced preview; live testing pending |
+| [UI/UX Design Studio](plugins/ui-ux-design/README.md) | Claude Code | Seven design agents, three workflows, accessibility and structured handoff | Advanced preview; live testing pending |
 | [Research Analyst](.claude/agents/research-analyst.md) | Claude Code | Evidence-based research, comparisons, and reports | Initial release; runtime testing pending |
 
 ## Recommended installation — Claude Code plugin
@@ -29,6 +30,23 @@ For a single lightweight worker, mention `@agent-deep-research:research-analyst`
 Install with `--scope project` instead of `--scope user` to share the plugin configuration with a project. No additional hosting or publisher API key is required; users supply their own authorized Claude access.
 
 [Plugin documentation](plugins/deep-research/README.md) · [Marketplace catalog](.claude-plugin/marketplace.json)
+
+### UI/UX Design Studio
+
+Install separately after registering the marketplace (update the marketplace if already registered):
+
+```bash
+claude plugin marketplace update ai-agent-library
+claude plugin install ui-ux-design@ai-agent-library --scope user
+```
+
+Open your project and use:
+
+```text
+/ui-ux-design:design-studio mode=deep Design a responsive dashboard with accessible interactions and developer handoff.
+```
+
+Other workflows: `/ui-ux-design:ux-audit` and `/ui-ux-design:design-system`. [Plugin guide](plugins/ui-ux-design/README.md). Preview: live runtime tests pending.
 
 ### Update or uninstall
 
